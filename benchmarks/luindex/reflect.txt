@@ -1,0 +1,49 @@
+# resolvedClsForNameSites
+58!<clinit>:()V@org.apache.lucene.store.FSDirectory->org.apache.lucene.store.FSDirectory
+43!getSpiClass:(Ljava/lang/String;)Ljava/lang/Class;@java.security.Security->java.security.MessageDigestSpi
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.store.FSDirectory->org.apache.lucene.store.FSDirectory
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.SegmentInfo->org.apache.lucene.index.SegmentInfo
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.util.UnicodeUtil->org.apache.lucene.util.UnicodeUtil
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.store.BufferedIndexInput->org.apache.lucene.store.BufferedIndexInput
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.CompoundFileWriter->org.apache.lucene.index.CompoundFileWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.IndexFileDeleter->org.apache.lucene.index.IndexFileDeleter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.util.CloseableThreadLocal->org.apache.lucene.util.CloseableThreadLocal
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.SegmentMerger->org.apache.lucene.index.SegmentMerger
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.DocumentsWriter->org.apache.lucene.index.DocumentsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.DocFieldConsumers->org.apache.lucene.index.DocFieldConsumers
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.StoredFieldsWriter->org.apache.lucene.index.StoredFieldsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.NormsWriter->org.apache.lucene.index.NormsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermsHash->org.apache.lucene.index.TermsHash
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.FreqProxTermsWriter->org.apache.lucene.index.FreqProxTermsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermVectorsTermsWriter->org.apache.lucene.index.TermVectorsTermsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.ConcurrentMergeScheduler->org.apache.lucene.index.ConcurrentMergeScheduler
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.LogMergePolicy->org.apache.lucene.index.LogMergePolicy
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.TokenStream->org.apache.lucene.analysis.TokenStream
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.StopFilter->org.apache.lucene.analysis.StopFilter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.IndexWriter->org.apache.lucene.index.IndexWriter
+2!run:()Ljava/lang/Object;@java.util.Currency$1->java.util.CurrencyData
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.FieldsWriter->org.apache.lucene.index.FieldsWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.DocFieldProcessorPerThread->org.apache.lucene.index.DocFieldProcessorPerThread
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.NormsWriterPerField->org.apache.lucene.index.NormsWriterPerField
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.FreqProxTermsWriterPerField->org.apache.lucene.index.FreqProxTermsWriterPerField
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermsHashPerField->org.apache.lucene.index.TermsHashPerField
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.ByteSliceReader->org.apache.lucene.index.ByteSliceReader
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.FreqProxFieldMergeState->org.apache.lucene.index.FreqProxFieldMergeState
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.store.RAMOutputStream->org.apache.lucene.store.RAMOutputStream
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermsHashPerThread->org.apache.lucene.index.TermsHashPerThread
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermInfosWriter->org.apache.lucene.index.TermInfosWriter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermVectorsTermsWriterPerField->org.apache.lucene.index.TermVectorsTermsWriterPerField
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.DocFieldConsumersPerThread->org.apache.lucene.index.DocFieldConsumersPerThread
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.TermVectorsTermsWriterPerThread->org.apache.lucene.index.TermVectorsTermsWriterPerThread
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.Token->org.apache.lucene.analysis.Token
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.index.StoredFieldsWriterPerField->org.apache.lucene.index.StoredFieldsWriterPerField
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.LowerCaseFilter->org.apache.lucene.analysis.LowerCaseFilter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.standard.StandardFilter->org.apache.lucene.analysis.standard.StandardFilter
+1!class$:(Ljava/lang/String;)Ljava/lang/Class;@org.apache.lucene.analysis.standard.StandardTokenizer->org.apache.lucene.analysis.standard.StandardTokenizer
+# resolvedObjNewInstSites
+120!getDirectory:(Ljava/io/File;Lorg/apache/lucene/store/LockFactory;)Lorg/apache/lucene/store/FSDirectory;@org.apache.lucene.store.FSDirectory->org.apache.lucene.store.FSDirectory
+42!newBundle:(Ljava/lang/String;Ljava/util/Locale;Ljava/lang/String;Ljava/lang/ClassLoader;Z)Ljava/util/ResourceBundle;@java.util.ResourceBundle$Control->sun.text.resources.FormatData,sun.text.resources.FormatData_en,sun.text.resources.FormatData_en_US,sun.util.resources.CurrencyNames,sun.util.resources.CurrencyNames_en_US,sun.util.resources.CalendarData,sun.util.resources.CalendarData_en
+# resolvedConNewInstSites
+118!newInstance0:()Ljava/lang/Object;@java.lang.Class->sun.nio.cs.UTF_8,sun.security.provider.Sun,sun.security.provider.MD5,org.apache.lucene.store.FSDirectory,sun.net.www.protocol.jar.Handler,sun.text.resources.FormatData,sun.text.resources.FormatData_en,sun.text.resources.FormatData_en_US,sun.util.resources.CurrencyNames,sun.util.resources.CurrencyNames_en_US,sun.util.resources.CalendarData,sun.util.resources.CalendarData_en
+# resolvedAryNewInstSites
+22!copyOf:([Ljava/lang/Object;ILjava/lang/Class;)[Ljava/lang/Object;@java.util.Arrays->sun.security.jca.ProviderConfig[],java.lang.String[]

@@ -1,0 +1,7 @@
+# resolvedClsForNameSites
+# resolvedObjNewInstSites
+42!newBundle:(Ljava/lang/String;Ljava/util/Locale;Ljava/lang/String;Ljava/lang/ClassLoader;Z)Ljava/util/ResourceBundle;@java.util.ResourceBundle$Control->sun.awt.resources.awt
+# resolvedConNewInstSites
+118!newInstance0:()Ljava/lang/Object;@java.lang.Class->sun.net.www.protocol.jar.Handler,sun.security.provider.Sun,sun.security.provider.NativePRNG,sun.security.provider.SHA,sun.awt.resources.awt
+# resolvedAryNewInstSites
+22!copyOf:([Ljava/lang/Object;ILjava/lang/Class;)[Ljava/lang/Object;@java.util.Arrays->java.util.Formatter$FormatString[],java.lang.String[],sun.security.jca.ProviderConfig[],java.lang.Thread[]
